@@ -1,4 +1,4 @@
-public static void Log(string message)
+	public static void Log(string message)
 		-Sends a debug message to the Sys.Log that can be exported to a text file when 'SaveLog()' is called.
 		PARAMETERS:
 			message - the debug message to be displayed in the exported Sys.Log file.
