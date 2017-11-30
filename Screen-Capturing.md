@@ -1,4 +1,4 @@
-public static void CaptureScreenshot (MonoBehaviour instance)
+	public static void CaptureScreenshot (MonoBehaviour instance)
 		-Saves a screenshot to default location: Application.persistentDataPath + "/" + Application.productName+ "/Screenshots/" + System.DateTime.Now.ToString("MMddyyyy - hhmmss") + ".png"
 		PARAMETERS:
 			instance - the instance calling the CaptureScreenshot method. Use 'this' by default.
