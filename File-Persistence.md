@@ -1,4 +1,4 @@
-public static void SaveDataToFile(string path, string[] data)
+	public static void SaveDataToFile(string path, string[] data)
 		-Saves string array to a specified path. (Path must include file name and extension.)
 		-Alternatively, 'Sys.SaveFile(string path, string[] data)' will perfrom the same operation.
 		PARAMETERS:
