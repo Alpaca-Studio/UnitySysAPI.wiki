@@ -7,7 +7,7 @@
 		USEAGE:
 			public string[] data = new string[]{"a","b","c"};
 				Sys.SaveDataToFile("Path_To_Text_File/SomeFile.txt", data);
-	__________________________________________________________________________________________	
+__________________________________________________________________________________________	
 	public static void SaveDataToFile(string path, string[] data, bool openDirectory)
 		-Saves string array to a specified path then opens file directory upon save. (Path must include file name and extension.)
 		-Alternatively, 'Sys.SaveFile(string path, string[] data, bool openDirectory)' will perfrom the same operation.
@@ -18,7 +18,7 @@
 		USEAGE:
 			public string[] data = new string[]{"a","b","c"};
 				Sys.SaveDataToFile("Path_To_Text_File/SomeFile.txt", data, true);	
-	__________________________________________________________________________________________
+__________________________________________________________________________________________
 	public static string[] LoadDataFromFile (string path)
 		-Loads data from a specified path and returns it as a string array. (Path must include file name and extension.)
 		-Alternatively, 'Sys.ReadFile(string path)' will perfrom the same operation.
@@ -27,7 +27,7 @@
 		USEAGE:
 			public string[] data;
 				data = Sys.LoadDataFromFile("Path_To_Text_File/SomeFile.txt");
-	__________________________________________________________________________________________	
+__________________________________________________________________________________________	
 	public static List<string> LoadDataFromFile (string path)
 		-Loads data from a specified path and returns it as a list of strings. (Path must include file name and extension.)
 		-Alternatively, 'Sys.ReadFile(string path)' will perfrom the same operation.
@@ -36,4 +36,4 @@
 		USEAGE:
 			public List<string> data;
 				data = Sys.LoadDataFromFile("Path_To_Text_File/SomeFile.txt");
-	__________________________________________________________________________________________
+__________________________________________________________________________________________
