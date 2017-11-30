@@ -9,7 +9,7 @@
 				USEAGE:
 					public int sum;
 						sum = Sys.Add(1,2,3,4);
-	__________________________________________________________________________________________					
+__________________________________________________________________________________________					
 	public static float Add(float a, float b, float c, float d)
 		-Returns sum of any given multiple values.
 		-Will add anywhere from two to four separate values.
@@ -21,7 +21,7 @@
 				USEAGE:
 					public float sum;
 						sum = Sys.Add(1.2f,2.2f,3.4f,4.5f);
-	__________________________________________________________________________________________
+__________________________________________________________________________________________
 	public static int Subtract(int a, int b, int c, int d)
 		-Returns sum of any given multiple values.
 		-Will subtract anywhere from two to four separate values.
@@ -33,7 +33,7 @@
 				USEAGE:
 					public int sum;
 						sum = Sys.Subtract(1,2,3,4);
-	__________________________________________________________________________________________					
+__________________________________________________________________________________________					
 	public static float Subtract(float a, float b, float c, float d)
 		-Returns sum of any given multiple values.
 		-Will subtract anywhere from two to four separate values.
@@ -45,7 +45,7 @@
 				USEAGE:
 					public float sum;
 						sum = Sys.Subtract(1.2f,2.2f,3.4f,4.5f);
-	__________________________________________________________________________________________					
+__________________________________________________________________________________________					
 	public static int Multiply(int a, int b, int c)
 		-Returns sum of any given multiple values.
 		-Will multiply anywhere from two to four separate values.
@@ -57,7 +57,7 @@
 				USEAGE:
 					public int sum;
 						sum = Sys.Multiply(1,2,3,4);
-	__________________________________________________________________________________________
+__________________________________________________________________________________________
 	public static float Multiply(float a, float b, float c)
 		-Returns sum of any given multiple values.
 		-Will multiply anywhere from two to four separate values.
@@ -69,7 +69,7 @@
 				USEAGE:
 					public float sum;
 						sum = Sys.Multiply(1.2f,2.2f,3.4f,4.5f);
-	__________________________________________________________________________________________
+__________________________________________________________________________________________
 	public static float Divide(float a, float b)
 		-This will return the quotient of the given values.
 		-Can return only float values.
@@ -79,4 +79,4 @@
 				USEAGE:
 					public int sum;
 						sum = Sys.Divide(1.2f,2.2f);
-	__________________________________________________________________________________________
+_________________________________________________________________________________________
