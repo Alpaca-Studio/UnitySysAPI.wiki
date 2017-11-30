@@ -1,4 +1,4 @@
-public static string GenerateUniqueID(int length)
+	public static string GenerateUniqueID(int length)
 		-Returns a randomly generated identification code of any given length.
 				PARAMETERS:
 					length - desired length of the returned unique identifier.
