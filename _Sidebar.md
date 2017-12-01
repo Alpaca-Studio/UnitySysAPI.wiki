@@ -1,5 +1,5 @@
-* [Home](https://github.com/Alpaca-Studio/UnitySysAPI/wiki)
-  * [Getting Started](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Getting-Started)
+* [Home](/wiki)
+  * [Getting Started](/wiki/Getting-Started)
     * Installing the UnitySysAPI
     * Updating the Sys API
     * Contributing to the Sys API
