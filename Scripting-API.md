@@ -1,4 +1,4 @@
-LOGGING METHODS:
+	LOGGING METHODS:
 	public static void Log(string message)
 		-Sends a debug message to the Sys.Log that can be exported to a text file when 'SaveLog()' is called.
 		PARAMETERS:
@@ -43,7 +43,7 @@ LOGGING METHODS:
 
 
 
-FILE SAVE/LOAD METHODS:
+	FILE SAVE/LOAD METHODS:
 	public static void SaveDataToFile(string path, string[] data)
 		-Saves string array to a specified path. (Path must include file name and extension.)
 		-Alternatively, 'Sys.SaveFile(string path, string[] data)' will perfrom the same operation.
@@ -86,7 +86,7 @@ FILE SAVE/LOAD METHODS:
 
 
 
-SCREEN CAPTURING METHODS:
+	SCREEN CAPTURING METHODS:
 	public static void CaptureScreenshot (MonoBehaviour instance)
 		-Saves a screenshot to default location: Application.persistentDataPath + "/" + Application.productName+ "/Screenshots/" + System.DateTime.Now.ToString("MMddyyyy - hhmmss") + ".png"
 		PARAMETERS:
@@ -128,7 +128,7 @@ SCREEN CAPTURING METHODS:
 
 	
 	
-BASIC ARITHMETIC METHODS:
+	BASIC ARITHMETIC METHODS:
 	public static int Add(int a, int b, int c, int d)
 		-Returns sum of any given multiple values.
 		-Will add anywhere from two to four separate values.
@@ -214,7 +214,7 @@ BASIC ARITHMETIC METHODS:
 
 	
 	
-SYSTEM INFORMATION METHODS:
+	SYSTEM INFORMATION METHODS:
 	public static void SaveSystemInfo (string path)
 		-Saves UnityEngine.SystemInfo data to a neatly formated text file at a specified path. (Path must include file name and extension.)
 		PARAMETERS:
@@ -239,7 +239,7 @@ SYSTEM INFORMATION METHODS:
 
 	
 	
-UNIQUE IDENTIFIER GENERATION METHODS:
+	UNIQUE IDENTIFIER GENERATION METHODS:
 	public static string GenerateUniqueID(int length)
 		-Returns a randomly generated identification code of any given length.
 				PARAMETERS:
