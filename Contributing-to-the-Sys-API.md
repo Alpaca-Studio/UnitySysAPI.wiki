@@ -81,6 +81,7 @@ Also do the same with [Documentation.txt](https://github.com/Alpaca-Studio/Unity
 
 Ideally we would like for you to edit files directly on the github. An easy way to do this would be:
 1. Open file in github’s editor.
+
 ![Fig-1a](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/EditFile.png)
 
 2. Select all content (*CTRL+A*) and then delete (*BACKSPACE*) so the file is now blank.
@@ -91,13 +92,17 @@ After all your changes are on your forked repository you can now create a pull r
 
 ## Creating a Pull Request
 At the homepage of your repository find the *Pull Requests* tab on the repository toolbar.
+
 ![PullReq.png](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/PullReq.png)
 
 On the right you will see a *Create Pull Request* button.
+
 ![NewPullReq.png](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/NewPullReq.png)
 
 This will take you to the create pull request screen as displayed here:
+
 ![CreatePullReq.png](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/CreatePullReq.png)
+
 Double check your files and make sure everything looks correct. In the title section briefly describe what you’ve changed. Then give a detailed summary in the description area below. After you are completed with the title and description you should then create your pull request.
 
 After you have submitted the request give us a few days to check everything over and get back to you. Within a week you should receive a response from us regarding your pull request. Your contributions will be live with the next update bundle. Thanks for your interest in contributing :D
