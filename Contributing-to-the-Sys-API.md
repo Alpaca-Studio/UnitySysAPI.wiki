@@ -81,7 +81,6 @@ Also do the same with [Documentation.txt](https://github.com/Alpaca-Studio/Unity
 
 Ideally we would like for you to edit files directly on the github. An easy way to do this would be:
 1. Open file in github’s editor.
-
 ![Fig-1a](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/EditFile.png)
 
 2. Select all content (*CTRL+A*) and then delete (*BACKSPACE*) so the file is now blank.
