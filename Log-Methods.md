@@ -10,8 +10,9 @@ Sends a user defined debug message to a list that can be exported to a text file
 All messages passed through the Sys.Log method are time stamped in the [MMDDYYHHMMSS] format.
 When _showInConsole_ is true, the message will be displayed in the console (via Unity's 'Debug.Log' method).
 ##### PARAMETERS:
-**_message_** - the debug message to be displayed in the exported Sys.Log file.
-**_showInConsole_** - if true, the Sys.Log message will also be passed to the console via Debug.Log method.
+###### **_message_** - the debug message to be displayed in the exported Sys.Log file.
+
+###### **_showInConsole_** - if true, the Sys.Log message will also be passed to the console via Debug.Log method.
 ##### USEAGE:
 	using System.Collections;
 	using UnityEngine;
@@ -54,8 +55,8 @@ ________________________________________________________________________________
 This method saves log data to a specified path. If no path is specified, data is saved to the default location: `{PersistentDataPath}/{ProjectName}/Logs/SysLog.txt`. This is the case when `SaveLog();` is called.
 If the log data should be saved to a different location, using `SaveLog("Path/To/Your/LogFile.txt");`. Also using `SaveLog("Path/To/Your/LogFile.txt", true);` will open your log's directory upon file save (Windows Only).
 ##### PARAMETERS:
-_**path**_ - desired path to save the Sys.Log as a text file.
-_**openDirectory**_ - if true, File Explorer will open the containing folder of your saved file (Desktop Only).
+###### _**path**_ - desired path to save the Sys.Log as a text file.
+###### _**openDirectory**_ - if true, File Explorer will open the containing folder of your saved file (Desktop Only).
 USEAGE:
 	Sys.SaveLog("Path_To_Log_File/SysLog.txt", true);
 ##### USEAGE:
