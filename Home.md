@@ -6,7 +6,7 @@ Here's a good illustration of what it can do for System.IO.Directory methods:
 
 ![fig 1](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/fig%201.png)
 
-Whether you're a beginner or skilled Unity developer the Sys API can prove itself to be a valuable resource in your projects. We encourage developers to add their own methods to the Sys API so the project will continue to grow and gain more traction among the community. If you're interested in contributing you should check out this [guide](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Contributing_to_the_SysAPI.md).
+Whether you're a beginner or skilled Unity developer the Sys API can prove itself to be a valuable resource in your projects. We encourage developers to add their own methods to the Sys API so the project will continue to grow and gain more traction among the community. If you're interested in contributing you should check out this [guide](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Contributing-to-the-Sys-API).
 
 If this if your first time using the Sys API we recommend heading over to the [Getting Started](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Getting-Started) wiki page. Or jump on over to the [Scripting Library](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Scripting-API).
 ___________
