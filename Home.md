@@ -11,7 +11,10 @@ Whether you're a beginner or skilled Unity developer the Sys API can prove itsel
 If this if your first time using the Sys API we recommend heading over to the [Getting Started](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Getting-Started) wiki page. Or jump on over to the [Scripting Library](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Scripting-API).
 ___________
 ## Examples
-In the Sys API we have provided examples in C# as well as javascript. Below displays two different translations of the same script. You will notice that calling Sys methods is the exact same in js as it is in C#
+
+In the Sys API we have provided examples in C# as well as javascript. Below displays two different translations of the same script. You will notice that calling Sys methods is the exact same regardless if you're coding in CSharp or javascript.
+
+
 #### C#:
 ```C#
 using System.IO;
