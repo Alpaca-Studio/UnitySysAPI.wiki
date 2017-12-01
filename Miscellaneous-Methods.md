@@ -1,5 +1,5 @@
 ## Unique Identifier Generation Methods
-> NOTE: Methods listed here are expieremental and may or may not be fully functional.
+_NOTE: Methods listed here are expieremental and may or may not be fully functional._
 ### Sys.GenerateUniqueID (Functional)
 > Method within UnityEngine.Sys class
 
@@ -17,27 +17,6 @@ Returns a randomly-generated identification code of any given length. The unique
 		void Start () {
 			//This generates a unique id with a length of 27 characters and returns it to the sessionID variable.
 			sessionID = Sys.GenerateUniqueID(27);
-	    }
-
-	}
-__________________________________________________________________________________________
-
-### 
-> Method within UnityEngine.Sys class
-
-	public static void 
-#### Description
-
-##### PARAMETERS:
-###### __ -
-###### __ -
-
-##### USEAGE:
-	using System.Collections;
-	using UnityEngine;
-	public class Example : MonoBehaviour {
-	    void Start () {
-
 	    }
 
 	}
