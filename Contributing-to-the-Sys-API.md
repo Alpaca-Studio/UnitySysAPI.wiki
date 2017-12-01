@@ -36,7 +36,7 @@ Test your method to ensure it functions as intended. If no errors or warnings ap
 After you are finished adding to/editing the *Sys_Master*, you should then document your new method in the **Documentation.txt** in the [*Assets/SysAPI*](https://github.com/Alpaca-Studio/UnitySysAPI/tree/master/Source/Assets/Sys_API) directory.
 In the **Documentation.txt**, find (or create) the category your method is classified under. 
 Describe what your function does, detail any attributes, and give an example. Refer to the Documentation.txt to see some examples.
-After you have edited the documentation, move on to *Submitting a Pull Request*.
+After you have edited the documentation, move on to [*Submitting a Pull Request*](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Contributing-to-the-Sys-API/_edit#creating-a-pull-request).
 
 ### Error Coding and Formatting:
 If a contribution is made to the Unity Sys API that defines a new error, the contributors must edit the __Sys Message Library__^ file accordingly.
@@ -49,7 +49,7 @@ Any error message should be formatted like the following example:
 ```[Sys API] ERROR002: Path or File not specified. (EC-SUD-037)```
 
 ##### Here’s a breakdown of the Sys API Error format:
-![ErrorFormat.png](/Documentation/Images/ErrorFormat.png)
+![ErrorFormat.png](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/ErrorFormat.png)
 1. The API the error pertains to.
 2. The error code.
 3. The error message.
@@ -68,7 +68,7 @@ Alternatively, you can use ```Sys.GetLine()``` to automatically retrieve line nu
 
 >**Output:** *[Sys API] ERROR002: Path or File not specified. (EC-SystemUpdateDownloader.cs-37)*
 
-After you have created your error code you must add it to the [Sys Message Library spreadsheet file](/Documentation/Sys%20Message%20Library.xlsx). 
+After you have created your error code you must add it to the [Sys Message Library spreadsheet file](https://github.com/Alpaca-Studio/UnitySysAPI/tree/master/Documentation/Sys%20Message%20Library.xlsx). 
 
 **^**_The 'Sys Message Library' is only available on the github and will NOT be downloaded alongside other update files at this time._
 
@@ -76,8 +76,8 @@ After you have created your error code you must add it to the [Sys Message Libra
 ### Updating Repository Files
 First, open the UnitySysAPI fork on your github. Next you will want to upload your new files to the exact directory displayed in the repository. If you created new directories and/or files be sure to add them accordingly.
 
-So if you edited the **SYS_MASTER.cs** file at [*Assets/Plugins/SysAPI/Scripts*](https://github.com/Alpaca-Studio/UnitySysAPI/tree/master/Source/Assets/Plugins/SysAPI/Scripts), you should delete the old **SYS_MASTER.cs** from your repository and then upload your new **SYS_MASTER.cs**.
-Also do the same with [Documentation.txt](https://github.com/Alpaca-Studio/UnitySysAPI/tree/master/Source/Assets/SysAPI/Documentation.txt) at *Assets/SysAPI/*.
+So if you edited the **SYS_MASTER.cs** file at [*Assets/Plugins/SysAPI/Scripts*](https://github.com/Alpaca-Studio/UnitySysAPI/tree/master/Source/Assets/Plugins/Sys_API/Scripts), you should delete the old **SYS_MASTER.cs** from your repository and then upload your new **SYS_MASTER.cs**.
+Also do the same with [Documentation.txt](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Sys_API/Documentation.txt) at *Assets/SysAPI/*.
 
 Ideally we would like for you to edit files directly on the github. An easy way to do this would be:
 1. Open file in github’s editor.
