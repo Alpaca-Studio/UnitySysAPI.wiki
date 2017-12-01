@@ -1,5 +1,5 @@
 ### Sys.Log
-> Method within UnityEngine.Sys Class
+> Method within UnityEngine.Sys class
 
 	public static void Log(string message)
 
@@ -28,7 +28,7 @@ When _showInConsole_ is true, the message will be displayed in the console (via 
 ________________________________________________________________________________________
 
 ### Sys.ClearLog
-> Method within UnityEngine.Sys Class
+> Method within UnityEngine.Sys class
 
 	public static void ClearLog()
 
@@ -46,7 +46,7 @@ Clears the log cache and wipes list data.
 	}
 __________________________________________________________________________________________
 ### Sys.SaveLog
-> Method within UnityEngine.Sys Class
+> Method within UnityEngine.Sys class
 
 	public static void SaveLog()
 	public static void SaveLog(string path)
@@ -57,8 +57,7 @@ If the log data should be saved to a different location, using `SaveLog("Path/To
 ##### PARAMETERS:
 ###### _**path**_ - desired path to save the Sys.Log as a text file.
 ###### _**openDirectory**_ - if true, File Explorer will open the containing folder of your saved file (Desktop Only).
-USEAGE:
-	Sys.SaveLog("Path_To_Log_File/SysLog.txt", true);
+
 ##### USEAGE:
 	using System.Collections;
 	using UnityEngine;
