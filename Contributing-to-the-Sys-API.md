@@ -33,7 +33,7 @@ Test your method to ensure it functions as intended. If no errors or warnings ap
 
 
 ### Creating New Documentation
-After you are finished adding to/editing the *Sys_Master*, you should then document your new method in the **Documentation.txt** in the [*Assets/SysAPI*](https://github.com/Alpaca-Studio/UnitySysAPI/tree/master/Source/Assets/SysAPI) directory.
+After you are finished adding to/editing the *Sys_Master*, you should then document your new method in the **Documentation.txt** in the [*Assets/SysAPI*](https://github.com/Alpaca-Studio/UnitySysAPI/tree/master/Source/Assets/Sys_API) directory.
 In the **Documentation.txt**, find (or create) the category your method is classified under. 
 Describe what your function does, detail any attributes, and give an example. Refer to the Documentation.txt to see some examples.
 After you have edited the documentation, move on to *Submitting a Pull Request*.
