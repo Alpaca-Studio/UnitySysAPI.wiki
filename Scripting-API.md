@@ -1,9 +1,12 @@
 ## Welcome to the UnitySysAPI Scripting Library
 > NOTE: As of v1.0.5 the Scripting Library will replace the raw **Doucmentation.txt** file available in the source package.
 
-###### Here you will find documentation about virtually every available method in the Sys API. With each method in the documentation we provide an example written in C#. Javascript examples will be added in the future.
+###### Here you will find documentation about virtually every available method in the Sys API. With each method in the documentation we provide an example written in C#. Javascript examples will be added in the future. The Scripting Library will be updated alongside the UnitySysAPI as new methods are added. If you're interested implementing a new method you should check out this [guide](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Contributing_to_the_SysAPI.md).
 
 
+
+
+## Links
 * [Log Methods](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Log-Methods)
     * [Sys.Log](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Log-Methods#syslog)
     * [Sys.ClearLog](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Log-Methods#sysclearlog)
