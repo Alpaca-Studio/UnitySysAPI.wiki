@@ -2,7 +2,7 @@
   * [Getting Started](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Getting-Started)
     * Installing the UnitySysAPI
     * Updating the Sys API
-    * Contributing to the Sys API
+    * [Contributing to the Sys API](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Contributing-to-the-Sys-API)
 * [Scripting API](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Scripting-API)
   * [Log Methods](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Log-Methods)
     * [Sys.Log](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Log-Methods#syslog)
