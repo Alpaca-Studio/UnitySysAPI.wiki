@@ -22,11 +22,15 @@ Updating the API is relatively simple. You could keep downloading the latest uni
 > In the _Sys API_ source package is two c# scripts that handle updating the API via the unity editor.
 > To update the Sys API navigate to _‘Tools/SysAPI/Options’_ or alternatively press __Control+W__ to open the Sys Options editor window.
 > ![1.gif](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/1.gif)
+
 > You will see a new window appear that looks something like this:
 > ![2.png](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/2.png)
+
 > The options window contains three buttons: __Check For Updates; Force Update;__ and __Example__. Pressing _‘Check for Updates’_ will check your version versus the latest version of the Sys API. If you have the latest version you will receive this message:
 > ![3.png](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/3.png)
+
 > If there is an update available the newest _SYS_MASTER.cs_ will be downloaded and saved to _‘/Assets/Plugins/SysAPI/SYS_MASTER.cs’_. After updating this message will display in the console:
-> ![4.png](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/DocumentationImages/4.png)
+> ![4.png](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/DocumentationImages/4.png)  
 > If somehow _SYS_MASTER.cs_ becomes corrupted you can press the _‘Force Update’_ button to grab the latest update from the server.
+
 > Lastly, pressing _‘Example’_ will generate a new game object named **_SYS_** and attach _Sys_API_CSharp_Example.cs_ and _Sys_API_JS_Example.js_ scripts (same as the _'SYS'_ object in the _Example.unity_ scene).
