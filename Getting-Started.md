@@ -17,8 +17,12 @@ Now would be an ideal time to check out the [_Scripting Library_](https://github
 __________
 
 ### Updating the Sys API
-Updating the API is relatively simple. You could keep downloading the latest unity package and syncing the files, but we created an editor script to make updating even easier. Here's a good step by step guide taken from the Read Me:
+Updating the API is relatively simple. You could keep downloading the latest unity package and syncing the files, but we created an editor script to make updating even easier. The update system works via the [SysUpdateDownloader](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Plugins/SysAPI/Scripts/SysUpdateDownloader.cs) and the [SysOptions](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Editor/SysOptions.cs) scripts.
+First the SysOptions starts play mode in the editor, then calls SysUpdateDownloader to download the vc.dxt file from here on the github. Then it checks the servers version code against the local version code. If the VC is different then the SysUpdateDownloader will download and replace the following scripts with the scripts on the server: [SYS_MASTER.cs](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Plugins/SysAPI/Scripts/SYS_MASTER.cs), [change.log](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Sys_API/change.log), [Documentation.txt](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Sys_API/Documentation.txt), [Sys_API_CSharp_Example.cs](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Sys_API/Examples/Sys_API_CSharp_Example.cs), [Sys_API_JS_Example.cs](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Sys_API/Examples/Sys_API_JS_Example.cs), and [SystemInformationLogger.cs](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Source/Assets/Editor/SystemInformationLogger.cs). 
+> NOTE: editing or altering **vc.dxt**, **SysOptions.cs**, or **SysUpdateDownloader.cs** is _NOT_ recommended and could result in errors.
+You can 'Force Update' the API to bypass vc.dxt checking and redownload the same package. This is generally used if somehow the API becomes corrupted. Keep in mind that the example scripts are also replaced so any edits will be lost.
 
+New lets go over how to download updates from within the Unity Editor. Here's a step by step guide taken from the Read Me:
 > In the _Sys API_ source package is two c# scripts that handle updating the API via the unity editor.
 > To update the Sys API navigate to _‘Tools/SysAPI/Options’_ or alternatively press __Control+W__ to open the Sys Options editor window.
 > ![1.gif](https://github.com/Alpaca-Studio/UnitySysAPI/blob/master/Documentation/Images/1.gif)
