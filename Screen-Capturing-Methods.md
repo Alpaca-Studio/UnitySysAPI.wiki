@@ -5,7 +5,7 @@
 	public static void CaptureScreenshot (MonoBehaviour instance, string path)
 	public static void CaptureScreenshot (MonoBehaviour instance, string path, bool openDirectory)
 #### Description
-The 'CaptureScreenshot' is used to save a screenshot to a specified path. (Path must include file name and '.png' extension.)
+The 'Sys.CaptureScreenshot' method is used to save a screenshot to a specified path. (Path must include file name and '.png' extension.)
 If the path argument is empty, screenshots will be saved to the default path of: `Application.persistentDataPath + "/" + Application.productName+ "/Screenshots/" + System.DateTime.Now.ToString("MMddyyyy - hhmmss") + ".png"`
 A notable benefit of using `Sys.CaptureScreenshot` as opposed to `Application.CaptureScreenshot` is the ability to specify the path the image will be saved and file name of the image.
 ##### PARAMETERS:
@@ -34,7 +34,7 @@ ________________________________________________________________________________
 
 	public static Texture2D LoadImageAtPath(string path) 
 #### Description
-'LoadImageAtPath' loads an image from a specified path and returns it as Texture2D.
+'Sys.LoadImageAtPath' loads an image from a specified path and returns it as Texture2D.
 ##### PARAMETERS:
 ###### path - the path (with file name and extension) containing the desired png image.
 
