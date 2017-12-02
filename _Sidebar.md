@@ -20,3 +20,4 @@
     * [Sys.LoadImageAtPath](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Screen-Capturing-Methods#sysloadimageatpath)
   * [Miscellaneous Methods](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Miscellaneous-Methods)
     * [Sys.GenerateUniqueID (Functional)](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Miscellaneous-Methods#sysgenerateuniqueid-functional)
+    * [Sys.URLAntiCache](https://github.com/Alpaca-Studio/UnitySysAPI/wiki/Miscellaneous-Methods#sysurlanticache)
