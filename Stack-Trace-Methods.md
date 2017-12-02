@@ -79,7 +79,7 @@ ________________________________________________________________________________
 
 	public static string FormatStackTrace(string format, bool getFileName, bool getMethodName, bool getLineNumber) 
 #### Description
-This variation of 'FormatStackTrace' allows for specific stack tracing. With the option to include/exclude any of the following: _File Name_, _Method Name_, and _Line Number_. You would need to use the formatting (`{0}{1}{2}') like above. However if you choose to exclude a stack trace attribute then the order would change by _-1_. For example, if the default order is:
+This variation of 'FormatStackTrace' allows for specific stack tracing. With the option to include/exclude any of the following: _File Name_, _Method Name_, and _Line Number_. You would need to use the formatting (`{0}{1}{2}`) like above. However if you choose to exclude a stack trace attribute then the order would change by _-1_. For example, if the default order is:
 	0 - Method Name
 	1 - File Name
 	2 - Line Number
